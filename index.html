@@ -27,7 +27,7 @@
 </div></header>
 <div class="intro" id="intro" aria-hidden="true"><img src="logo_white.png" alt="" width="900" height="646"></div>
 <main id="main">
-<section class="hero" id="home"><div class="wrap hero-grid">
+<section class="hero" id="home" data-view="home"><div class="wrap hero-grid">
 <div>
 <div class="eyebrow">A systematic approach to multi-asset investing</div>
 <h1>Quantifying Risk.<br><em>Compounding Value.</em></h1>
@@ -43,13 +43,24 @@
 <p class="hero-note" id="heroStatus">Loading the latest validated close.</p>
 </div>
 </div></section>
-<div class="strip"><div class="wrap strip-grid">
+<div class="strip" data-view="home"><div class="wrap strip-grid">
 <div><strong>$100M</strong><span>Initial simulated capital</span></div>
 <div><strong>8%</strong><span>Strategic volatility target</span></div>
 <div><strong>Long only</strong><span>No leverage, no short selling</span></div>
 <div><strong>27 Dec</strong><span>Final evaluation, 2026</span></div>
 </div></div>
-<section class="section shade" id="performance"><div class="wrap">
+<section class="section shade" data-view="home"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Explore</div><h2>Inside QuonTech.</h2></div><p>One strategic allocation, two active layers, and every figure traceable to its source. Choose a section to continue.</p></div>
+<div class="explore">
+<a href="#performance"><span class="round-no">01</span><h3>Performance &amp; risk</h3><p>Validated daily NAV, return, volatility and Sharpe ratio, by round and since inception.</p><span class="go">View performance →</span></a>
+<a href="#strategy"><span class="round-no">02</span><h3>Investment process</h3><p>The strategic allocation and the two active layers, each within a stated risk budget.</p><span class="go">View strategy →</span></a>
+<a href="#portfolio"><span class="round-no">03</span><h3>Portfolio</h3><p>Allocation by sleeve, active risk and the explorer of all current holdings.</p><span class="go">View portfolio →</span></a>
+<a href="#research"><span class="round-no">04</span><h3>Research</h3><p>The Quality + Low Beta screen, the macro tilt, the stock review and benchmark comparisons.</p><span class="go">View research →</span></a>
+<a href="#documents"><span class="round-no">05</span><h3>Documents</h3><p>Technical reports, presentations and portfolio descriptions for every round.</p><span class="go">View documents →</span></a>
+<a href="#team"><span class="round-no">06</span><h3>Team</h3><p>Six MSc students at Università della Svizzera italiana, one investment process.</p><span class="go">Meet the team →</span></a>
+</div>
+</div></section>
+<section class="section shade" id="performance" data-view="performance"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">01 / Portfolio monitor</div><h2>Performance &amp; risk.</h2></div><p>Realised performance from validated end-of-day closes, refreshed automatically by the repository's daily workflow. Latest valuation date: <strong data-asof>loading</strong>.</p></div>
 <div class="kpis">
 <div class="kpi"><span>Portfolio value<span class="tag">realised</span></span><strong id="navVal">&nbsp;</strong><small>USD · cash and dividends included</small></div>
@@ -74,7 +85,7 @@
 </div>
 <noscript>JavaScript is required to load the performance data and draw the charts.</noscript>
 </div></section>
-<section class="section" id="strategy"><div class="wrap">
+<section class="section" id="strategy" data-view="strategy"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">02 / Investment process</div><h2>One core. Two active layers.</h2></div><p>The nine-ETF equal-weight strategic allocation set in Round 1 is the fixed reference for every later decision. Each round is a deliberate, risk-budgeted deviation from it.</p></div>
 <div class="rounds">
 <article class="round"><div class="round-top"><span class="round-no">01</span><span class="round-date">16 Oct to 6 Nov</span></div><h3>Strategic asset allocation</h3><p>Portfolio D, Inflation Resilient: nine ETFs in equal weight across equities, fixed income, gold and commodities, selected out of 28 candidate portfolios on out-of-sample results.</p><span class="limit">8% volatility target · 8.69% ex ante at inception</span></article>
@@ -89,7 +100,7 @@
 </div>
 <div class="buttons"><a class="btn light" href="about.html">Investment policy and approach ↗</a></div>
 </div></section>
-<section class="section shade" id="portfolio"><div class="wrap">
+<section class="section shade" id="portfolio" data-view="portfolio"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">03 / Portfolio construction</div><h2>Inside the current portfolio.</h2></div><p><span data-holdings-label>Round 3</span> holdings at the Bloomberg close of <span data-holdings-date>27 Nov 2026</span>, read from the same configuration file the performance tracker uses. Weights are execution weights, not drifted market weights.</p></div>
 <div class="allocation-grid">
 <div class="panel">
@@ -116,7 +127,7 @@
 <div class="tablefoot"><span class="small muted" id="holdingCount" aria-live="polite"></span><button class="linkbtn" id="expandHold" type="button">Show all positions ↓</button></div>
 </div>
 </div></section>
-<section class="section" id="research"><div class="wrap">
+<section class="section" id="research" data-view="research"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">04 / Active research</div><h2>Evidence behind every position.</h2></div><p>Round 3 combines a defensive equity factor strategy with a commodity and rate-cycle tilt, and reviews each Round 2 stock on its current valuation.</p></div>
 <div class="research-grid">
 <article class="panel">
@@ -164,13 +175,13 @@
 <p class="chart-caption">Round 1 is the SAA itself, so it has no active return. Realised Round 2 figures are Bloomberg daily closes, reconciled with PORT (Round 3 report, section 3); ex ante figures are from section 7; the backtest is from section 5.</p>
 </div>
 </div></section>
-<section class="section shade" id="documents"><div class="wrap">
+<section class="section shade" id="documents" data-view="documents"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">05 / Research archive</div><h2>Research you can trace.</h2></div><p>For each round: the technical report with the analysis and code, the slides presented to the class, and the full portfolio description with every position, quantity and weight.</p></div>
 <div class="archive" id="archive"></div>
 <p class="chart-caption" id="docStatus" aria-live="polite">Documents open in a new tab.</p>
 <noscript><p><a href="reports/">Browse the reports folder</a></p></noscript>
 </div></section>
-<section class="section" id="team"><div class="wrap">
+<section class="section" id="team" data-view="team"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">06 / Our people</div><h2>Six perspectives. One process.</h2></div><p>Six MSc students at Università della Svizzera italiana: four in Financial Technology &amp; Computing and two in Quantitative Finance. We share the research, challenge every idea and take every investment decision together.</p></div>
 <div class="team-grid" id="teamGrid"></div>
 <noscript><p>Luca Aulari, Sara Mantovani, Vittoria Pescio, David Rizzi, Duccio Sacchi, Gabriele Zotti.</p></noscript>
