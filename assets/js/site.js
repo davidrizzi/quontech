@@ -7,6 +7,18 @@
   'use strict';
   document.documentElement.classList.add('js');
 
+  /* ------------------------------------------------------------------ logo intro */
+  // Same timing as the original site: logo fades in, the curtain lifts at 0.95 s, gone at 2.1 s.
+  const intro = document.getElementById('intro');
+  if (intro) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) intro.remove();
+    else {
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => intro.classList.add('is-open'), 950);
+      setTimeout(() => { intro.classList.add('is-gone'); document.body.style.overflow = ''; }, 2100);
+    }
+  }
+
   const RAW = 'https://raw.githubusercontent.com/davidrizzi/quontech/main/';
   const $ = id => document.getElementById(id);
   const n = x => typeof x === 'number' && Number.isFinite(x);
