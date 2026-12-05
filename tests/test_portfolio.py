@@ -223,20 +223,62 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(len(p2['positions']), 12)
 
     def test_real_two_period_config_chains_and_is_active(self):
+        # Round 1 + Round 2 only, as they stood on 10 Nov (later periods are tested separately).
+        cfg = copy.deepcopy(self.full_config)
+        cfg['periods'] = cfg['periods'][:2]
         days1 = business_days('2026-10-16', '2026-11-06')
         bars = self.make_bars(days1, growth=0.0)
-        for x in self.full_config['periods'][1]['positions']:
+        for x in cfg['periods'][1]['positions']:
             tk, ref = x['ticker'], float(x['official_reference_close'])
             series = bars.setdefault(tk, {})
             series['2026-11-06'] = {'close': ref, 'dividend': 0, 'split': 0}
             series['2026-11-09'] = {'close': ref * 1.01, 'dividend': 0, 'split': 0}
         for tk in bars:
             bars[tk].setdefault('2026-11-09', {'close': bars[tk]['2026-11-06']['close'], 'dividend': 0, 'split': 0})
-        pts = qt.construct_series(self.full_config, bars, today=date(2026, 11, 10))
-        self.assertEqual(qt.holdings_status(self.full_config, date(2026, 11, 10)), 'active')
+        pts = qt.construct_series(cfg, bars, today=date(2026, 11, 10))
+        self.assertEqual(qt.holdings_status(cfg, date(2026, 11, 10)), 'active')
         self.assertEqual(pts[-1]['period'], 'Round 2')
         self.assertEqual(pts[-1]['date'], '2026-11-09')
         self.assertGreater(pts[-1]['daily_return_pct'], 0.9)
+
+    # ---------------------------------------------------------------- Round 3 holdings
+    def test_round3_period_reconciles_to_official_nav(self):
+        p3 = self.full_config['periods'][2]
+        self.assertEqual((p3['reference_date'], p3['valid_until']), ('2026-11-27', '2026-12-27'))
+        total = sum(qt.money(x['official_basis_usd']) for x in p3['positions']) + qt.money(p3['cash_usd'])
+        self.assertAlmostEqual(float(total), 95429545.13, delta=0.01)
+        self.assertEqual(len(p3['positions']), 35)
+        sleeves = [x['sleeve'] for x in p3['positions']]
+        self.assertEqual((sleeves.count('ETF'), sleeves.count('Discretionary'), sleeves.count('Quantitative')), (9, 3, 23))
+
+    def test_real_three_period_config_chains_without_revising_history(self):
+        cfg = self.full_config
+        p2, p3 = cfg['periods'][1], cfg['periods'][2]
+        bars = self.make_bars(business_days('2026-10-16', '2026-11-06'), growth=0.0)
+        for x in p2['positions']:
+            series = bars.setdefault(x['ticker'], {})
+            for day in business_days('2026-11-06', '2026-11-27'):
+                series[day] = {'close': float(x['official_reference_close']), 'dividend': 0, 'split': 0}
+        for tk in bars:  # Round 1 ETFs priced flat through Round 2
+            for day in business_days('2026-11-06', '2026-11-27'):
+                bars[tk].setdefault(day, {'close': bars[tk]['2026-11-06']['close'], 'dividend': 0, 'split': 0})
+        for x in p3['positions']:  # one close per ticker on 27 Nov: the Round 3 reference close
+            bars.setdefault(x['ticker'], {})['2026-11-27'] = {'close': float(x['official_reference_close']), 'dividend': 0, 'split': 0}
+        two = copy.deepcopy(cfg)
+        two['periods'] = two['periods'][:2]
+        before = qt.construct_series(two, copy.deepcopy(bars), today=date(2026, 11, 28))
+        for x in p3['positions']:
+            ref = float(x['official_reference_close'])
+            bars[x['ticker']]['2026-11-30'] = {'close': ref * 1.01, 'dividend': 0, 'split': 0}
+        for tk in bars:
+            bars[tk].setdefault('2026-11-30', {'close': bars[tk]['2026-11-27']['close'], 'dividend': 0, 'split': 0})
+        pts = qt.construct_series(cfg, bars, today=date(2026, 12, 1))
+        self.assertEqual(qt.holdings_status(cfg, date(2026, 12, 1)), 'active')
+        self.assertEqual(pts[-1]['period'], 'Round 3')
+        self.assertEqual(pts[-1]['date'], '2026-11-30')
+        old = {p['date']: p['nav_usd'] for p in before}
+        for p in pts[:-1]:
+            self.assertEqual(p['nav_usd'], old[p['date']])  # Round 3 weights never touch earlier periods
 
     def test_fractional_shares_are_accepted(self):
         cfg = copy.deepcopy(self.full_config)
