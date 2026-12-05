@@ -53,7 +53,32 @@
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }));
   }
   const anchorLinks = nav ? [...nav.querySelectorAll('a[href^="#"]')] : [];
-  if (anchorLinks.length && 'IntersectionObserver' in window) {
+
+  /* ------------------------------------------------------------------ views (index.html)
+     The home page shows one view at a time: Home on arrival, then the section chosen in the menu.
+     Each view has its own address (index.html#performance), so links, bookmarks and Back work.
+     Without JavaScript every section stays visible as one long page. */
+  const views = [...document.querySelectorAll('[data-view]')];
+  const viewIds = [...new Set(views.map(v => v.dataset.view))];
+  const TITLES = { home: 'QuonTech Asset Management | USI Asset Management Challenge 2026', performance: 'Performance', strategy: 'Strategy', portfolio: 'Portfolio', research: 'Research', documents: 'Documents', team: 'Team' };
+  function route() {
+    let id = decodeURIComponent(location.hash.slice(1)) || 'home';
+    if (!viewIds.includes(id)) id = 'home';
+    views.forEach(v => { v.hidden = v.dataset.view !== id; });
+    anchorLinks.forEach(a => {
+      const on = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.title = id === 'home' ? TITLES.home : `${TITLES[id] || id} | QuonTech Asset Management`;
+    window.scrollTo(0, 0);
+  }
+  if (viewIds.includes('home')) {
+    window.addEventListener('hashchange', route);
+    route();
+    // The browser jumps to a #section anchor after load; undo it so every view opens at the top.
+    window.addEventListener('load', () => requestAnimationFrame(() => window.scrollTo(0, 0)));
+  } else if (anchorLinks.length && 'IntersectionObserver' in window) {
     const obs = new IntersectionObserver(entries => entries.forEach(e => {
       if (e.isIntersecting) anchorLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
     }), { rootMargin: '-20% 0px -65% 0px' });
