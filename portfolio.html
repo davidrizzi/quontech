@@ -4,143 +4,153 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio | QuonTech Asset Management</title>
-<meta name="description" content="The three rounds of the Asset Management Challenge 2026, our risk budget and the performance of the QuonTech portfolio.">
-<meta name="author" content="QuonTech Asset Management">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="QuonTech Asset Management">
-<meta property="og:title" content="Portfolio | QuonTech Asset Management">
-<meta property="og:description" content="The three rounds of the Asset Management Challenge 2026, our risk budget and the performance of the QuonTech portfolio.">
-<meta property="og:url" content="https://davidrizzi.github.io/quontech/portfolio.html">
-<meta property="og:image" content="https://davidrizzi.github.io/quontech/logo_navy.png">
-<meta name="twitter:card" content="summary">
+<meta name="description" content="Performance, holdings, risk and research of the QuonTech portfolio.">
 <link rel="canonical" href="https://davidrizzi.github.io/quontech/portfolio.html">
-<link rel="icon" href="logo_navy.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="assets/quontech-portfolio.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio | QuonTech Asset Management">
+<meta property="og:description" content="Performance, holdings, risk and research of the QuonTech portfolio.">
+<meta property="og:image" content="https://davidrizzi.github.io/quontech/logo_navy.png">
+<meta name="theme-color" content="#0C1C2F">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="index.html" aria-label="QuonTech home"><img src="logo_navy_h.png" alt="QuonTech Asset Management"></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="portfolio.html" class="active">Portfolio</a>
-      <a href="documents.html">Documents</a>
-      <a href="team.html">Team</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+<div class="topbar"><div class="wrap"><span>USI Lugano · Asset Management Challenge 2026</span><span>Group 8 · Academic investment research</span></div></div>
+<header class="header"><div class="wrap navrow">
+<a class="brand" href="index.html" aria-label="QuonTech Asset Management, home"><img src="logo_navy_h.png" alt="QuonTech Asset Management" width="172" height="46"></a>
+<button class="menu" id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="#performance">Performance</a><a href="#strategy">Strategy</a><a href="#portfolio">Portfolio</a><a href="#research">Research</a><a href="documents.html">Documents</a><a href="team.html">Team</a><a href="contact.html" class="navcta">Contact</a></nav>
+</div></header>
 <main id="main">
-  <section class="page-head">
-    <div class="container">
-      <h1>Portfolio Approach</h1>
-      <p class="lead">We manage USD 100 million, long-only, in three rounds. The first round sets a strategic asset allocation and fixes it for the rest of the challenge; the second and third deviate from it tactically, each within a stated budget of active risk. Performance is measured by the Sharpe Ratio of the returns realised from the start of the first round to 27 December 2026.</p>
-      <hr class="rule">
-    </div>
-  </section>
-  <section>
-    <div class="container">
-      <div class="rounds">
-        <div class="round reveal">
-          <div class="no">01</div><div class="bar"></div>
-          <h3>First round</h3>
-          <p class="round-sub">Strategic asset allocation</p>
-          <p>We allocate the full USD 100 million across broad asset classes with long-only ETFs: the long-run allocation we consider most appropriate, built to an annual volatility target of 8%. The weights come from an explicit method, and the allocation is backtested with monthly rebalancing. This allocation does not change again: it is the reference against which everything we do later is measured.</p>
-          <p class="round-date">Presented 20 and 22 October 2026</p>
-        </div>
-        <div class="round reveal">
-          <div class="no">02</div><div class="bar"></div>
-          <h3>Second round</h3>
-          <p class="round-sub">Discretionary equity investing</p>
-          <p>We sell part of the allocation and invest the proceeds in individual stocks, chosen on an explicit valuation and on catalysts we expect before the end of the year. The deviation is sized by a tracking-error budget against our own allocation, between 2% and 5% per year, so that the active risk stays deliberate rather than accidental.</p>
-          <p class="round-date">Presented 10 and 12 November 2026</p>
-        </div>
-        <div class="round reveal">
-          <div class="no">03</div><div class="bar"></div>
-          <h3>Third round</h3>
-          <p class="round-sub">Quantitative and macro strategies</p>
-          <p>We add two tactical strategies: one quantitative, built on factors such as value, momentum, quality or low beta, and one macro, expressed through the yield curve, currencies, commodities or a global theme. Total ex ante tracking error against our allocation stays at or below 7% per year, and every stock from the second round is kept or closed on the evidence.</p>
-          <p class="round-date">Presented 1 and 3 December 2026</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section section-grey">
-    <div class="container">
-      <h2 class="section-title">Risk framework</h2>
-      <div class="cards">
-        <div class="card reveal"><h3>Volatility target</h3><p>The strategic allocation targets 8% annual volatility, with ex ante volatility between 7% and 9%, computed from the covariance matrix of monthly USD returns over the last sixty months and annualised.</p></div>
-        <div class="card reveal"><h3>Value at Risk</h3><p>We translate that risk into a one-month Value at Risk at the 5% level, reported both as a percentage of the portfolio and in dollars, and we compare realised volatility with the target at every round.</p></div>
-        <div class="card reveal"><h3>Active risk</h3><p>Tactical deviations are measured as tracking error against our own allocation: 2% to 5% per year in the second round, at most 7% in the third, including the positions we carry over.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title tight">Performance</h2>
-      <p class="lead center">Tracked every trading day from end-of-day prices, starting from the USD 100 million basket valued at the close of 16 October 2026. The table below reports each round on its own period and the whole challenge, as in the challenge guidelines.</p>
-      <div class="qt-performance" data-quontech-performance data-qt-source="data/portfolio_performance.json" aria-labelledby="qt-perf-label">
-        <dl class="qt-kpis" id="qt-perf-label">
-          <div class="qt-kpi qt-kpi--hero"><dt>Return since 16 Oct</dt><dd><span class="qt-value is-empty" data-qt-return>&mdash;</span><span class="qt-sub" data-qt-obs>Awaiting data</span></dd></div>
-          <div class="qt-kpi"><dt>Portfolio value</dt><dd><span class="qt-value is-empty" data-qt-nav>&mdash;</span><span class="qt-sub">Cash and dividends included</span></dd></div>
-          <div class="qt-kpi"><dt>Volatility</dt><dd><span class="qt-value is-empty" data-qt-vol>&mdash;</span><span class="qt-sub">Annualised, daily returns</span></dd></div>
-          <div class="qt-kpi"><dt>Sharpe Ratio</dt><dd><span class="qt-value is-empty" data-qt-sharpe>&mdash;</span><span class="qt-sub">Annualised, vs 1-month T-bill</span></dd></div>
-        </dl>
-        <div class="qt-chart" data-qt-chart aria-live="polite"></div>
-        <div class="qt-foot">
-          <p>Estimates from independent end-of-day prices, cash and dividends on the ex-date; risk-free rate is the 1-month US Treasury bill. Official figures are those computed in Bloomberg and may differ slightly.</p>
-          <p class="qt-status" data-qt-status>Awaiting the first verified US close</p>
-        </div>
-      </div>
-      <h3 class="perf-sub">At each round</h3>
-      <table class="facts perf reveal">
-        <thead><tr><th scope="col">Period</th><th scope="col">Return</th><th scope="col">Volatility</th><th scope="col">Sharpe Ratio</th></tr></thead>
-        <tbody>
-          <tr data-qt-milestone="first_round"><th scope="row">First round</th><td class="pending" data-label="Return">&mdash;</td><td class="pending" data-label="Volatility">&mdash;</td><td class="pending" data-label="Sharpe Ratio">&mdash;</td></tr>
-          <tr data-qt-milestone="second_round"><th scope="row">Second round</th><td class="pending" data-label="Return">&mdash;</td><td class="pending" data-label="Volatility">&mdash;</td><td class="pending" data-label="Sharpe Ratio">&mdash;</td></tr>
-          <tr data-qt-milestone="third_round"><th scope="row">Third round</th><td class="pending" data-label="Return">&mdash;</td><td class="pending" data-label="Volatility">&mdash;</td><td class="pending" data-label="Sharpe Ratio">&mdash;</td></tr>
-          <tr data-qt-milestone="whole_challenge"><th scope="row">Whole challenge</th><td class="pending" data-label="Return">&mdash;</td><td class="pending" data-label="Volatility">&mdash;</td><td class="pending" data-label="Sharpe Ratio">&mdash;</td></tr>
-        </tbody>
-      </table>
-      <p class="table-note reveal">Rounds run from close to close: 16 October to 6 November, 6 November to 27 November, 27 November to 27 December 2026. The whole challenge, from 16 October to 27 December, is the basis of the ranking. Volatility and Sharpe Ratio are annualised from daily returns.</p>
-    </div>
-  </section>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Portfolio</div><h1>Portfolio &amp; performance.</h1><p>USD 100 million, long-only, managed in three rounds. The strategic allocation set in Round 1 is the reference; Rounds 2 and 3 deviate from it tactically, each within a stated budget of active risk.</p></div></section>
+<section class="section shade" id="performance"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">01 / Portfolio monitor</div><h2>Performance &amp; risk.</h2></div><p>Realised performance from validated end-of-day closes, refreshed automatically by the repository's daily workflow. Latest valuation date: <strong data-asof>loading</strong>.</p></div>
+<div class="kpis">
+<div class="kpi"><span>Portfolio value<span class="tag">realised</span></span><strong id="navVal">&nbsp;</strong><small>USD · cash and dividends included</small></div>
+<div class="kpi"><span>Cumulative return<span class="tag">realised</span></span><strong id="returnVal">&nbsp;</strong><small>Since the 16 Oct 2026 inception</small></div>
+<div class="kpi"><span>Annualised volatility<span class="tag">realised</span></span><strong id="volVal">&nbsp;</strong><small>Daily returns × √252</small></div>
+<div class="kpi"><span>Sharpe ratio<span class="tag">realised</span></span><strong id="sharpeVal">&nbsp;</strong><small>Annualised · 1-month US T-bill</small></div>
+</div>
+<div class="performance-grid">
+<div class="panel">
+<div class="panel-title"><div><h3>Portfolio value, indexed</h3><p>16 October 2026 = 100</p></div>
+<div class="controls" id="periodTabs" aria-label="Performance window"><button class="tab" data-range="all" aria-pressed="true">All</button><button class="tab" data-range="r1" aria-pressed="false">R1</button><button class="tab" data-range="r2" aria-pressed="false">R2</button><button class="tab" data-range="r3" aria-pressed="false">R3</button></div></div>
+<div class="chartbox"><div id="chart"><div class="chart-empty">Loading performance data.</div></div><div class="chart-tip" id="tip" hidden></div></div>
+<p class="chart-caption">The dashed line marks the inception value. Vertical markers show the Round 2 and Round 3 rebalancing dates. Hover over the chart for daily values.</p>
+<div class="statusline"><span class="dot"></span><span id="dataStatus" aria-live="polite">Loading data/portfolio_performance.json.</span></div>
+</div>
+<div class="panel">
+<div class="panel-title"><div><h3>Performance by round</h3><p>Each round measured on its own holding period</p></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Period</th><th>Return</th><th>Vol.</th><th>Sharpe</th></tr></thead><tbody id="milestones"><tr><td colspan="4" style="text-align:center">Loading</td></tr></tbody></table></div>
+<p class="callout">The challenge ranking uses the Sharpe ratio of realised returns from 16 October to 27 December 2026. These are independent end-of-day estimates (Yahoo Finance prices on the official Bloomberg baskets) and may differ slightly from Bloomberg PORT. Volatility and Sharpe are shown from five daily returns.</p>
+<a class="linkbtn" href="https://github.com/davidrizzi/quontech/blob/main/data/portfolio_performance.json" target="_blank" rel="noopener">View source data ↗</a>
+</div>
+</div>
+<noscript>JavaScript is required to load the performance data and draw the charts.</noscript>
+</div></section>
+<section class="section" id="strategy"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">02 / Investment process</div><h2>One core. Two active layers.</h2></div><p>The nine-ETF equal-weight strategic allocation set in Round 1 is the fixed reference for every later decision. Each round is a deliberate, risk-budgeted deviation from it.</p></div>
+<div class="rounds">
+<article class="round"><div class="round-top"><span class="round-no">01</span><span class="round-date">16 Oct to 6 Nov</span></div><h3>Strategic asset allocation</h3><p>Portfolio D, Inflation Resilient: nine ETFs in equal weight across equities, fixed income, gold and commodities, selected out of 28 candidate portfolios on out-of-sample results.</p><span class="limit">8% volatility target · 8.69% ex ante at inception</span></article>
+<article class="round"><div class="round-top"><span class="round-no">02</span><span class="round-date">6 Nov to 27 Nov</span></div><h3>Discretionary equity</h3><p>Three fundamental ideas, Dollar General, Chewy and Micron, valued with peer multiples and DCF and sized with the Treynor-Black model. Three further candidates were rejected.</p><span class="limit">3.95% ex ante tracking error · 2–5% mandate</span></article>
+<article class="round"><div class="round-top"><span class="round-no">03</span><span class="round-date">27 Nov to 27 Dec</span></div><h3>Quantitative &amp; macro</h3><p>A 23-stock Quality + Low Beta sleeve from a Bloomberg screen, a commodity and rate-cycle tilt of the strategic ETFs, and revised sizes for the Round 2 stocks.</p><span class="limit">3.45% ex ante tracking error · 7% ceiling</span></article>
+</div>
+<div class="framework">
+<div class="panel"><div class="eyebrow">Strategic risk</div><h3>7–9% ex ante volatility</h3><p>Centred on an 8% target, from the annualised covariance matrix of the last 60 monthly USD returns.</p></div>
+<div class="panel"><div class="eyebrow">Loss measure</div><h3>1-month 95% VaR</h3><p>Reported in percent and in dollars at every round, with a monthly-rebalanced historical backtest.</p></div>
+<div class="panel"><div class="eyebrow">Active risk</div><h3>Tracking error vs the SAA</h3><p>2–5% in Round 2 and at most 7% in Round 3, including positions carried over from earlier rounds.</p></div>
+<div class="panel"><div class="eyebrow">Implementation</div><h3>Bloomberg PRTU</h3><p>Positions entered at the reference close, monitored in PORT and reconciled with the published portfolio descriptions.</p></div>
+</div>
+<div class="buttons"><a class="btn light" href="about.html">Investment policy and approach ↗</a></div>
+</div></section>
+<section class="section shade" id="portfolio"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">03 / Portfolio construction</div><h2>Inside the current portfolio.</h2></div><p><span data-holdings-label>Round 3</span> holdings at the Bloomberg close of <span data-holdings-date>27 Nov 2026</span>, read from the same configuration file the performance tracker uses. Weights are execution weights, not drifted market weights.</p></div>
+<div class="allocation-grid">
+<div class="panel">
+<div class="panel-title"><div><h3>Allocation by sleeve</h3><p><span data-positions>35</span> securities plus residual cash</p></div></div>
+<div class="donut-layout"><div class="donut" id="donut" role="img" aria-label="Allocation by sleeve"><div><strong id="donutCount">35</strong><span>POSITIONS</span></div></div><div id="legend"></div></div>
+<p class="chart-caption">Official trade-date NAV <strong id="navOfficial">loading</strong> · residual cash <span id="cashOfficial">loading</span>. Source: Round 3 portfolio description, Bloomberg PRTU portfolio TRI-FORCE.</p>
+</div>
+<div class="panel">
+<div class="panel-title"><div><h3>Active risk utilisation<span class="tag">ex ante</span></h3><p>Annualised, against the original SAA</p></div></div>
+<div class="risk-row"><span>Tracking error</span><strong>3.45% <small class="small muted">/ 7.00%</small></strong></div>
+<div class="track" role="img" aria-label="49 percent of the tracking-error ceiling used"><span style="width:49.29%"></span></div>
+<div class="risk-row small muted"><span>49% of the ceiling used</span><span>3.55 pp headroom</span></div>
+<div class="risk-mini"><div><strong>9.38%</strong><span>Ex ante volatility · SAA 8.63%</span></div><div><strong>4.45%</strong><span>1-month 95% VaR · SAA 4.10%</span></div></div>
+<p class="chart-caption">Full 35-instrument covariance matrix, 60 monthly USD total returns (Nov 2021 to Oct 2026), final whole-share weights. Forecasts, not realised performance. Source: Round 3 report, section 7.</p>
+</div>
+</div>
+<div class="panel">
+<div class="panel-title"><div><h3>Holdings explorer</h3><p>USD · prices at the <span data-holdings-date>27 Nov 2026</span> Bloomberg close</p></div><button class="linkbtn" id="csvBtn" type="button">Export holdings CSV ↓</button></div>
+<div class="hold-controls">
+<div class="controls" id="holdingTabs" aria-label="Filter by sleeve"><button class="tab" data-filter="All" aria-pressed="true">All <span data-count="All">35</span></button><button class="tab" data-filter="ETF" aria-pressed="false">ETFs (<span data-count="ETF">9</span>)</button><button class="tab" data-filter="Discretionary" aria-pressed="false">Discretionary (<span data-count="Discretionary">3</span>)</button><button class="tab" data-filter="Quantitative" aria-pressed="false">Quant (<span data-count="Quantitative">23</span>)</button></div>
+<label class="sr-only" for="search">Search holdings</label><input id="search" class="search" type="search" placeholder="Search ticker or company" autocomplete="off">
+</div>
+<div class="table-scroll"><table class="data-table holding-table"><thead><tr><th><button data-sort="ticker" type="button">Ticker ↕</button></th><th>Security</th><th>Sleeve</th><th>Close ($)</th><th>Shares</th><th><button data-sort="weight" type="button">Weight ↓</button></th></tr></thead><tbody id="holdingsBody"><tr><td colspan="6" style="text-align:center">Loading holdings</td></tr></tbody></table></div>
+<div class="tablefoot"><span class="small muted" id="holdingCount" aria-live="polite"></span><button class="linkbtn" id="expandHold" type="button">Show all positions ↓</button></div>
+</div>
+</div></section>
+<section class="section" id="research"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">04 / Active research</div><h2>Evidence behind every position.</h2></div><p>Round 3 combines a defensive equity factor strategy with a commodity and rate-cycle tilt, and reviews each Round 2 stock on its current valuation.</p></div>
+<div class="research-grid">
+<article class="panel">
+<div class="eyebrow">Systematic equity · Bloomberg EQS / EQBT</div>
+<h3 class="title">Quality + Low Beta</h3>
+<p class="muted small">Universe: Russell 1000 excluding Financials and Real Estate (794 names on 27 Nov 2026). Each factor is a cross-sectional percentile rank; the composite is ranked again and the top three percentile groups are held in equal weight: 23 stocks, about the top 3%.</p>
+<div class="factorweights" role="img" aria-label="Return on assets 28.57 percent, gross profit to assets 28.57 percent, low beta 42.86 percent"><span style="width:28.57%"></span><span style="width:28.57%"></span><span style="width:42.86%"></span></div>
+<div class="factorlabels"><div><b>28.57%</b>Return on assets</div><div><b>28.57%</b>Gross profit / assets</div><div><b>42.86%</b>Low beta</div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Backtest, Oct 2006 to Oct 2026<span class="tag">backtest</span></th><th>QL</th><th>Russell 1000</th></tr></thead><tbody>
+<tr><td>CAGR</td><td>11.13%</td><td>10.92%</td></tr>
+<tr><td>Annual volatility</td><td>13.84%</td><td>15.58%</td></tr>
+<tr><td>Sharpe, gross</td><td>0.717</td><td>0.642</td></tr>
+<tr><td>Sharpe, after 10 bps costs</td><td>0.664</td><td>n/a</td></tr>
+<tr><td>Maximum drawdown</td><td class="negative">−34.4%</td><td class="negative">−51.1%</td></tr>
+<tr><td>Beta to the index</td><td>0.69</td><td>1.00</td></tr>
+</tbody></table></div>
+<p class="callout">240 monthly rebalances, risk-free 1.63%. The edge comes from 2006 to 2015; in the 2016 to 2026 evaluation window the index had the higher Sharpe (0.861 vs 0.774) and the alpha is not statistically significant (t = 1.53). We treat the sleeve as a defensive tilt, not as a source of guaranteed outperformance. Average monthly turnover 60.9%.</p>
+</article>
+<article class="panel">
+<div class="eyebrow">Macro · Commodity and rate cycle</div>
+<h3 class="title">Supply-shock reversal</h3>
+<p class="muted small">The 2026 energy supply shock is unwinding while core inflation stays sticky (core PCE +0.3% m/m in October, 3.3% y/y). We expect the commodity windfall to fade and short rates to stay high: underweight energy and broad commodities, overweight short-dated Treasuries. All three instruments are already in the SAA.</p>
+<div class="macro-row" data-tilt="SHY"><div><strong>SHY</strong><small>1–3 year US Treasuries</small></div><div><small>SAA → final</small><span data-final>11.11% → 12.84%</span></div><div class="delta" data-delta>+1.73 pp</div></div>
+<div class="macro-row" data-tilt="XLE"><div><strong>XLE</strong><small>US energy equities</small></div><div><small>SAA → final</small><span data-final>11.11% → 8.22%</span></div><div class="delta" data-delta>−2.89 pp</div></div>
+<div class="macro-row" data-tilt="PDBC"><div><strong>PDBC</strong><small>Diversified commodities</small></div><div><small>SAA → final</small><span data-final>11.11% → 9.65%</span></div><div class="delta" data-delta>−1.46 pp</div></div>
+<p class="callout"><strong>Risk discipline.</strong> The tilt adds 0.26 pp of ex ante tracking error (3.19% without it, 3.45% with it). A renewed supply disruption (XLE +15%, PDBC +10%) would cost about 0.6 pp against the SAA. Monitoring triggers: PDBC back above its 6 November close of $18.77, or a Fed cut in December.</p>
+<h3 class="subhead">Round 2 stock review</h3>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Position</th><th>Decision</th><th>Next results</th><th>Final weight</th></tr></thead><tbody>
+<tr><td>DG</td><td>Keep 100%</td><td>3 Dec 2026</td><td data-weight="DG">2.15%</td></tr>
+<tr><td>CHWY</td><td>Reduce to 75%</td><td>9 Dec 2026</td><td data-weight="CHWY">4.37%</td></tr>
+<tr><td>MU</td><td>Reduce to 70%</td><td>17 Dec 2026</td><td data-weight="MU">1.61%</td></tr>
+</tbody></table></div>
+</article>
+</div>
+<div class="panel" style="margin-top:16px">
+<div class="panel-title"><div><h3>Benchmark comparisons</h3><p>Realised results, ex ante forecasts and backtests are reported separately and never mixed</p></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Measure</th><th>Type</th><th>QuonTech</th><th>Benchmark</th><th>Difference</th></tr></thead><tbody>
+<tr><td>Round 2 return, 6 to 27 Nov 2026 (vs SAA)</td><td>Realised</td><td class="negative">−2.62%</td><td class="negative">−2.19%</td><td class="negative">−0.44 pp</td></tr>
+<tr><td>Round 2 tracking error, annualised (vs SAA)</td><td>Realised</td><td>4.3%</td><td>n/a</td><td>n/a</td></tr>
+<tr><td>Round 3 volatility (vs SAA)</td><td>Ex ante</td><td>9.38%</td><td>8.63%</td><td>+0.75 pp</td></tr>
+<tr><td>Round 3 1-month 95% VaR (vs SAA)</td><td>Ex ante</td><td>4.45%</td><td>4.10%</td><td>+0.35 pp</td></tr>
+<tr><td>Round 3 tracking error (vs 7% ceiling)</td><td>Ex ante</td><td>3.45%</td><td>7.00%</td><td>3.55 pp headroom</td></tr>
+<tr><td>QL sleeve Sharpe, 2006 to 2026 (vs Russell 1000)</td><td>Backtest</td><td>0.717</td><td>0.642</td><td>+0.075</td></tr>
+</tbody></table></div>
+<p class="chart-caption">Round 1 is the SAA itself, so it has no active return. Realised Round 2 figures are Bloomberg daily closes, reconciled with PORT (Round 3 report, section 3); ex ante figures are from section 7; the backtest is from section 5.</p>
+</div>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="container f-top">
-    <div class="f-brand">
-      <img src="logo_white_h.png" alt="QuonTech Asset Management">
-      <p>Universit&agrave; della Svizzera italiana<br>Via Giuseppe Buffi 13<br>6900 Lugano, Switzerland</p>
-    </div>
-    <div class="f-col">
-      <h4>Navigate</h4>
-      <nav aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="documents.html">Documents</a>
-        <a href="team.html">Team</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-    <div class="f-col">
-      <h4>The challenge</h4>
-      <p>Asset Management Challenge 2026<br>Financial Modeling<br>Universit&agrave; della Svizzera italiana</p>
-    </div>
-  </div>
-  <div class="container f-bottom">
-    <p>&copy; 2026 QuonTech Asset Management</p>
-    <p class="disclaimer">Student project. The portfolio is managed in a simulated environment for the Financial Modeling course and is not an offer or a recommendation to invest.</p>
-  </div>
-</footer>
-<button class="to-top" aria-label="Back to top">&uarr;</button>
-<script src="main.js"></script>
-<script defer src="assets/quontech-portfolio.js"></script>
+<footer class="footer"><div class="wrap">
+<div class="footer-grid">
+<div><img src="logo_white_h.png" alt="QuonTech Asset Management" width="168" height="45"><p>Università della Svizzera italiana<br>Via Giuseppe Buffi 13<br>6900 Lugano, Switzerland</p></div>
+<div><h3>Explore</h3><a href="index.html#performance">Performance</a><a href="portfolio.html">Portfolio</a><a href="documents.html">Documents</a><a href="about.html">About</a><a href="team.html">Team</a></div>
+<div><h3>The challenge</h3><p>Asset Management Challenge 2026<br>Financial Modeling · Group 8</p><a href="https://github.com/davidrizzi/quontech" target="_blank" rel="noopener">GitHub repository ↗</a><a href="contact.html">Contact</a></div>
+</div>
+<div class="footnote"><span>© 2026 QuonTech Asset Management</span><span>Academic student project for the Financial Modeling course. The portfolio is managed in a simulated environment and is not an offer, a solicitation or a recommendation to invest. Backtested and realised returns do not predict future results.</span></div>
+</div></footer>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

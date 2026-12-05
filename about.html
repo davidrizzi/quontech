@@ -4,101 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | QuonTech Asset Management</title>
-<meta name="description" content="Company profile, investment approach and investment policy of QuonTech Asset Management, Group 8 of the Asset Management Challenge 2026 at USI Lugano.">
-<meta name="author" content="QuonTech Asset Management">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="QuonTech Asset Management">
-<meta property="og:title" content="About | QuonTech Asset Management">
-<meta property="og:description" content="Company profile, investment approach and investment policy of QuonTech Asset Management, Group 8 of the Asset Management Challenge 2026 at USI Lugano.">
-<meta property="og:url" content="https://davidrizzi.github.io/quontech/about.html">
-<meta property="og:image" content="https://davidrizzi.github.io/quontech/logo_navy.png">
-<meta name="twitter:card" content="summary">
+<meta name="description" content="Company profile, investment approach and investment policy of QuonTech Asset Management.">
 <link rel="canonical" href="https://davidrizzi.github.io/quontech/about.html">
-<link rel="icon" href="logo_navy.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About | QuonTech Asset Management">
+<meta property="og:description" content="Company profile, investment approach and investment policy of QuonTech Asset Management.">
+<meta property="og:image" content="https://davidrizzi.github.io/quontech/logo_navy.png">
+<meta name="theme-color" content="#0C1C2F">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="index.html" aria-label="QuonTech home"><img src="logo_navy_h.png" alt="QuonTech Asset Management"></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="about.html" class="active">About</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="documents.html">Documents</a>
-      <a href="team.html">Team</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+<div class="topbar"><div class="wrap"><span>USI Lugano · Asset Management Challenge 2026</span><span>Group 8 · Academic investment research</span></div></div>
+<header class="header"><div class="wrap navrow">
+<a class="brand" href="index.html" aria-label="QuonTech Asset Management, home"><img src="logo_navy_h.png" alt="QuonTech Asset Management" width="172" height="46"></a>
+<button class="menu" id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#performance">Performance</a><a href="index.html#strategy">Strategy</a><a href="portfolio.html">Portfolio</a><a href="index.html#research">Research</a><a href="documents.html">Documents</a><a href="team.html">Team</a><a href="contact.html" class="navcta">Contact</a></nav>
+</div></header>
 <main id="main">
-  <section class="band">
-    <div class="container reveal">
-      <h1>Company profile</h1>
-      <p>QuonTech Asset Management is the investment team of Group 8 in the Asset Management Challenge 2026, part of the Financial Modeling course at USI Lugano. We manage a long-only portfolio of USD 100 million from October to the end of December 2026. The portfolio is built in three rounds: a strategic asset allocation that stays fixed until the end of the challenge, and two tactical deviations from it. Performance is measured by the Sharpe Ratio of the realised returns, with the one-month US Treasury bill as the risk-free rate. Our goal is to earn that return inside a risk budget we state in advance, and to be able to explain every position we hold.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Our approach</h2>
-      <div class="cards">
-        <div class="card reveal"><h3>Quantitative Precision</h3><p>We set the weights with optimisation and risk budgeting, we measure the risk contribution of every position, and we backtest the allocation with monthly rebalancing before we commit capital to it.</p></div>
-        <div class="card reveal"><h3>Fundamental and Macro Insight</h3><p>We value companies with the methods of the course, we look for catalysts that can re-rate them within our horizon, and we link every tactical position to a view on growth, inflation and central banks.</p></div>
-        <div class="card reveal"><h3>Disciplined Risk Control</h3><p>The allocation is built to a volatility target, the deviations are limited by a tracking-error budget against it, and both are reported ex ante, not justified after the fact.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="section section-grey">
-    <div class="container">
-      <h2 class="section-title">Investment policy at a glance</h2>
-      <table class="facts reveal">
-        <tbody>
-          <tr><th scope="row">Capital</th><td>USD 100 million, allocated at inception. Cash earns no interest.</td></tr>
-          <tr><th scope="row">Universe</th><td>Global equities and exchange traded products. The first round uses only ETFs on broad asset classes; individual stocks enter from the second round.</td></tr>
-          <tr><th scope="row">Positions</th><td>Long-only in every round. No short selling and no borrowing. The number of positions is kept deliberately low.</td></tr>
-          <tr><th scope="row">Objective</th><td>The highest Sharpe Ratio we can earn inside our risk budget, with the one-month US Treasury bill as the risk-free rate.</td></tr>
-          <tr><th scope="row">Risk budget</th><td>8% annual volatility target on the strategic allocation, with ex ante volatility between 7% and 9%, and a one-month 5% Value at Risk reported in percent and in dollars.</td></tr>
-          <tr><th scope="row">Active risk</th><td>Ex ante tracking error against our own allocation: between 2% and 5% in the second round, at most 7% in the third.</td></tr>
-          <tr><th scope="row">Reference</th><td>Our strategic asset allocation, fixed in the first round. The challenge sets no common benchmark.</td></tr>
-          <tr><th scope="row">Horizon</th><td>From the first round to 27 December 2026. The portfolio is rebalanced once per round and held unchanged in between.</td></tr>
-          <tr><th scope="row">Reporting</th><td>A technical report, a full portfolio description and a public presentation at every round, published on this website.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">About</div><h1>Company profile.</h1><p>The investment team of Group 8 in the USI Asset Management Challenge 2026: one strategic allocation, two active layers, and a risk budget stated before return is judged.</p></div></section>
+<section class="section"><div class="wrap two-col">
+<div><div class="eyebrow">Company profile</div><h2 style="margin-top:10px">Who we are.</h2></div>
+<div class="prose">
+<p>QuonTech Asset Management is the investment team of Group 8 in the Asset Management Challenge 2026, part of the Financial Modeling course at USI Lugano. We manage a long-only portfolio of USD 100 million from October to the end of December 2026.</p>
+<p>The portfolio is built in three rounds: a strategic asset allocation that stays fixed until the end of the challenge, and two tactical deviations from it. Performance is measured by the Sharpe ratio of the realised returns, with the one-month US Treasury bill as the risk-free rate.</p>
+<p>Our goal is to earn that return inside a risk budget we state in advance, and to be able to explain every position we hold.</p>
+</div>
+</div></section>
+<section class="section shade"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Our approach</div><h2>Three principles.</h2></div></div>
+<div class="pillars">
+<div class="panel"><div class="eyebrow">01</div><h3>Quantitative precision</h3><p>We set the weights with optimisation and risk budgeting, we measure the risk contribution of every position, and we backtest the allocation with monthly rebalancing before we commit capital to it.</p></div>
+<div class="panel"><div class="eyebrow">02</div><h3>Fundamental and macro insight</h3><p>We value companies with the methods of the course, we look for catalysts that can re-rate them within our horizon, and we link every tactical position to a view on growth, inflation and central banks.</p></div>
+<div class="panel"><div class="eyebrow">03</div><h3>Disciplined risk control</h3><p>The allocation is built to a volatility target, the deviations are limited by a tracking-error budget against it, and both are reported ex ante, not justified after the fact.</p></div>
+</div>
+</div></section>
+<section class="section"><div class="wrap two-col">
+<div><div class="eyebrow">Investment policy</div><h2 style="margin-top:10px">At a glance.</h2></div>
+<dl class="policy">
+<dt>Capital</dt><dd>USD 100 million, allocated at inception. Cash earns no interest.</dd>
+<dt>Universe</dt><dd>Global equities and exchange-traded products. The first round uses only ETFs on broad asset classes; individual stocks enter from the second round.</dd>
+<dt>Positions</dt><dd>Long-only in every round. No short selling and no borrowing.</dd>
+<dt>Objective</dt><dd>The highest Sharpe ratio we can earn inside our risk budget, with the one-month US Treasury bill as the risk-free rate.</dd>
+<dt>Risk budget</dt><dd>8% annual volatility target on the strategic allocation, with ex ante volatility between 7% and 9%, and a one-month 5% Value at Risk reported in percent and in dollars.</dd>
+<dt>Active risk</dt><dd>Ex ante tracking error against our own allocation: between 2% and 5% in the second round, at most 7% in the third.</dd>
+<dt>Reference</dt><dd>Our strategic asset allocation, fixed in the first round. The challenge sets no common benchmark.</dd>
+<dt>Horizon</dt><dd>From the first round to 27 December 2026. The portfolio is rebalanced once per round and held unchanged in between.</dd>
+<dt>Reporting</dt><dd>A technical report, a full portfolio description and a presentation at every round, published on the <a class="linkbtn" href="documents.html">Documents</a> page.</dd>
+</dl>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="container f-top">
-    <div class="f-brand">
-      <img src="logo_white_h.png" alt="QuonTech Asset Management">
-      <p>Universit&agrave; della Svizzera italiana<br>Via Giuseppe Buffi 13<br>6900 Lugano, Switzerland</p>
-    </div>
-    <div class="f-col">
-      <h4>Navigate</h4>
-      <nav aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="documents.html">Documents</a>
-        <a href="team.html">Team</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-    <div class="f-col">
-      <h4>The challenge</h4>
-      <p>Asset Management Challenge 2026<br>Financial Modeling<br>Universit&agrave; della Svizzera italiana</p>
-    </div>
-  </div>
-  <div class="container f-bottom">
-    <p>&copy; 2026 QuonTech Asset Management</p>
-    <p class="disclaimer">Student project. The portfolio is managed in a simulated environment for the Financial Modeling course and is not an offer or a recommendation to invest.</p>
-  </div>
-</footer>
-<button class="to-top" aria-label="Back to top">&uarr;</button>
-<script src="main.js"></script>
+<footer class="footer"><div class="wrap">
+<div class="footer-grid">
+<div><img src="logo_white_h.png" alt="QuonTech Asset Management" width="168" height="45"><p>Università della Svizzera italiana<br>Via Giuseppe Buffi 13<br>6900 Lugano, Switzerland</p></div>
+<div><h3>Explore</h3><a href="index.html#performance">Performance</a><a href="portfolio.html">Portfolio</a><a href="documents.html">Documents</a><a href="about.html">About</a><a href="team.html">Team</a></div>
+<div><h3>The challenge</h3><p>Asset Management Challenge 2026<br>Financial Modeling · Group 8</p><a href="https://github.com/davidrizzi/quontech" target="_blank" rel="noopener">GitHub repository ↗</a><a href="contact.html">Contact</a></div>
+</div>
+<div class="footnote"><span>© 2026 QuonTech Asset Management</span><span>Academic student project for the Financial Modeling course. The portfolio is managed in a simulated environment and is not an offer, a solicitation or a recommendation to invest. Backtested and realised returns do not predict future results.</span></div>
+</div></footer>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
