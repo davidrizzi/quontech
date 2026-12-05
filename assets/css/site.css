@@ -269,3 +269,12 @@ noscript{display:block;padding:10px 0;color:var(--muted)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.topbar,.header,.menu,.buttons,.footer{display:none}.section{padding:20px 0}}
+
+/* ---------- logo intro (home and team pages, as on the original site) ---------- */
+.intro{display:none}
+.js .intro{position:fixed;inset:0;z-index:1000;background:var(--navy);display:flex;align-items:center;justify-content:center;transition:transform 1.1s cubic-bezier(.77,0,.18,1)}
+.intro img{width:min(420px,70vw);height:auto;opacity:0;transform:scale(.96);animation:introLogo 1.2s ease-out .2s forwards}
+.js .intro.is-open{transform:translateY(-100%)}
+.js .intro.is-gone{display:none}
+@keyframes introLogo{to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.js .intro{display:none}}
