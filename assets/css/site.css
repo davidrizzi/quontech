@@ -278,3 +278,15 @@ noscript{display:block;padding:10px 0;color:var(--muted)}
 .js .intro.is-gone{display:none}
 @keyframes introLogo{to{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.js .intro{display:none}}
+
+/* ---------- home view: section tiles (index.html shows one view at a time) ---------- */
+[data-view][hidden]{display:none!important}
+.explore{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.explore a{display:block;background:#fff;border:1px solid var(--line);padding:24px;transition:border-color .15s}
+.explore a:hover{border-color:var(--steel)}
+.explore .round-no{font-size:30px}
+.explore h3{font-size:18px;margin:12px 0 6px}
+.explore p{font-size:12px;color:var(--muted)}
+.explore .go{display:block;margin-top:14px;color:var(--steel);font-size:12px;font-weight:600}
+@media(max-width:1000px){.explore{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.explore{grid-template-columns:1fr}}
