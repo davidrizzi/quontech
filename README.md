@@ -30,4 +30,4 @@ Ex ante risk figures and backtest results come from the round reports and are la
 - New round documents: add the PDF to `reports/` with the name listed in `assets/js/site.js` (`DOCS`).
 - New holdings: add a period to `data/portfolio_config.json` (see `scripts/README_TRACKER.md`); add `name` and
   `sleeve` (`ETF`, `Discretionary` or `Quantitative`) to each position so the holdings explorer can label it.
-- LinkedIn links: fill the last field of each member in `TEAM` in `assets/js/site.js`.
+- After editing `assets/css/site.css` or `assets/js/site.js`, raise the `?v=` number in the `<link>` and `<script>` tags of every page so browsers load the new files at once.
