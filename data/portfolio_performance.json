@@ -6,24 +6,24 @@
   "reference_date": "2026-10-16",
   "first_observation": "2026-10-19",
   "holdings_valid_until": "2026-12-27",
-  "as_of": "2026-12-08",
-  "last_updated_utc": "2026-12-09T21:09:11+00:00",
+  "as_of": "2026-12-17",
+  "last_updated_utc": "2026-12-18T13:28:00+00:00",
   "source": "Yahoo Finance prices via unofficial yfinance; Bloomberg initial basket; FRED DGS1MO risk-free",
   "method": "Bloomberg reference-close basket values + vendor closing price relatives, chain-linked across holding periods; cash + declared dividends on ex-dates; not exact PRTU NAV. Splits force manual review.",
   "metrics_method": "Return compounded over the window. Volatility = sample st. dev. of daily returns x sqrt(252). Sharpe = (mean daily return - mean daily 1-month T-bill rate [yield/252]) / st. dev. of daily returns x sqrt(252). Volatility and Sharpe shown from 5 daily returns.",
   "risk_free_source": "1-month US Treasury bill (FRED DGS1MO, comparable to Bloomberg USGG1M). Yield known at the previous close, divided by 252 for each daily return.",
   "initial_capital_usd": 100000000.0,
-  "latest_nav_usd": 93633685.57,
-  "latest_return_pct": -6.366314,
+  "latest_nav_usd": 95952225.63,
+  "latest_return_pct": -4.047774,
   "metrics": {
     "to_date": {
       "start_close": "2026-10-16",
-      "as_of_close": "2026-12-08",
-      "n_returns": 36,
-      "return_pct": -6.3663,
-      "volatility_pct": 11.9831,
-      "sharpe": -4.1257,
-      "risk_free_ann_pct": 4.1358
+      "as_of_close": "2026-12-17",
+      "n_returns": 43,
+      "return_pct": -4.0478,
+      "volatility_pct": 11.9051,
+      "sharpe": -2.3244,
+      "risk_free_ann_pct": 4.1616
     },
     "milestones": [
       {
@@ -345,56 +345,119 @@
     {
       "date": "2026-12-01",
       "period": "Round 3",
-      "nav_usd": 95272926.68,
-      "return_pct": -4.727073,
-      "index_100": 95.272927,
-      "daily_return_pct": -0.008362,
+      "nav_usd": 95401131.43,
+      "return_pct": -4.598869,
+      "index_100": 95.401131,
+      "daily_return_pct": 0.126193,
       "risk_free_pct": 0.01698413
     },
     {
       "date": "2026-12-02",
       "period": "Round 3",
-      "nav_usd": 95857323.33,
-      "return_pct": -4.142677,
-      "index_100": 95.857323,
-      "daily_return_pct": 0.613392,
+      "nav_usd": 95985528.08,
+      "return_pct": -4.014472,
+      "index_100": 95.985528,
+      "daily_return_pct": 0.612568,
       "risk_free_pct": 0.01706349
     },
     {
       "date": "2026-12-03",
       "period": "Round 3",
-      "nav_usd": 93727245.65,
-      "return_pct": -6.272754,
-      "index_100": 93.727246,
-      "daily_return_pct": -2.222133,
+      "nav_usd": 96204812.52,
+      "return_pct": -3.795187,
+      "index_100": 96.204813,
+      "daily_return_pct": 0.228456,
       "risk_free_pct": 0.01702381
     },
     {
       "date": "2026-12-04",
       "period": "Round 3",
-      "nav_usd": 93843389.64,
-      "return_pct": -6.15661,
-      "index_100": 93.84339,
-      "daily_return_pct": 0.123917,
+      "nav_usd": 96320956.51,
+      "return_pct": -3.679043,
+      "index_100": 96.320957,
+      "daily_return_pct": 0.120726,
       "risk_free_pct": 0.01702381
     },
     {
       "date": "2026-12-07",
       "period": "Round 3",
-      "nav_usd": 93557277.27,
-      "return_pct": -6.442723,
-      "index_100": 93.557277,
-      "daily_return_pct": -0.304883,
+      "nav_usd": 96034844.14,
+      "return_pct": -3.965156,
+      "index_100": 96.034844,
+      "daily_return_pct": -0.297041,
       "risk_free_pct": 0.01698413
     },
     {
       "date": "2026-12-08",
       "period": "Round 3",
-      "nav_usd": 93633685.57,
-      "return_pct": -6.366314,
-      "index_100": 93.633686,
-      "daily_return_pct": 0.08167,
+      "nav_usd": 96111252.44,
+      "return_pct": -3.888748,
+      "index_100": 96.111252,
+      "daily_return_pct": 0.079563,
       "risk_free_pct": 0.01698413
+    },
+    {
+      "date": "2026-12-09",
+      "period": "Round 3",
+      "nav_usd": 97684118.73,
+      "return_pct": -2.315881,
+      "index_100": 97.684119,
+      "daily_return_pct": 1.636506,
+      "risk_free_pct": 0.01702381
+    },
+    {
+      "date": "2026-12-10",
+      "period": "Round 3",
+      "nav_usd": 96059080.4,
+      "return_pct": -3.94092,
+      "index_100": 96.05908,
+      "daily_return_pct": -1.663565,
+      "risk_free_pct": 0.01706349
+    },
+    {
+      "date": "2026-12-11",
+      "period": "Round 3",
+      "nav_usd": 95976065.07,
+      "return_pct": -4.023935,
+      "index_100": 95.976065,
+      "daily_return_pct": -0.086421,
+      "risk_free_pct": 0.01702381
+    },
+    {
+      "date": "2026-12-14",
+      "period": "Round 3",
+      "nav_usd": 95645000.77,
+      "return_pct": -4.354999,
+      "index_100": 95.645001,
+      "daily_return_pct": -0.344945,
+      "risk_free_pct": 0.01702381
+    },
+    {
+      "date": "2026-12-15",
+      "period": "Round 3",
+      "nav_usd": 94732534.46,
+      "return_pct": -5.267466,
+      "index_100": 94.732534,
+      "daily_return_pct": -0.954014,
+      "risk_free_pct": 0.01702381
+    },
+    {
+      "date": "2026-12-16",
+      "period": "Round 3",
+      "nav_usd": 94888640.7,
+      "return_pct": -5.111359,
+      "index_100": 94.888641,
+      "daily_return_pct": 0.164786,
+      "risk_free_pct": 0.01706349
+    },
+    {
+      "date": "2026-12-17",
+      "period": "Round 3",
+      "nav_usd": 95952225.63,
+      "return_pct": -4.047774,
+      "index_100": 95.952226,
+      "daily_return_pct": 1.120877,
+      "risk_free_pct": 0.01706349
     }
   ]
 }
