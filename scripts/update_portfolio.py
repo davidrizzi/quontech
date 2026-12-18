@@ -423,8 +423,11 @@ def build_metrics(config, points, today):
 
 # --------------------------------------------------------------------------- output
 
-def validate_history(new_points, output_path=OUTPUT_PATH):
-    """Fail on material retroactive changes to published history (>10 bps NAV)."""
+def validate_history(new_points, output_path=OUTPUT_PATH, approved=None):
+    """Fail on material retroactive changes to published history (>10 bps NAV).
+
+    `approved` ({'through': ISO date, 'max_pct': float}) lets a hand-reviewed revision of dates up to
+    `through` pass, up to max_pct. Used when a vendor adds a late dividend to already published days."""
     file = Path(output_path)
     if not file.exists():
         return
@@ -436,7 +439,10 @@ def validate_history(new_points, output_path=OUTPUT_PATH):
     for day, old_nav in old_map.items():
         if day not in new_map:
             raise ValueError(f'Published date disappeared: {day}')
-        if abs(new_map[day] / old_nav - 1) > .001:
+        tol = .001
+        if approved and day <= approved['through']:
+            tol = float(approved['max_pct']) / 100
+        if abs(new_map[day] / old_nav - 1) > tol:
             raise ValueError(f'Historical NAV on {day} revised >10 bps: {old_nav} vs {new_map[day]}; manual review needed')
 
 
@@ -477,7 +483,7 @@ def main():
     points = construct_series(c, prices, today)
     rates = download_risk_free(c, points[-1]['date'])
     attach_risk_free(c, points, rates)
-    validate_history(points)
+    validate_history(points, approved=c.get('approved_history_revision'))
     payload = build_output(c, points, build_metrics(c, points, today), today)
     if args.dry_run:
         print(json.dumps({k: payload[k] for k in ('as_of', 'holdings_status', 'latest_nav_usd', 'metrics')}, indent=2))
