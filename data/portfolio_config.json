@@ -100,6 +100,10 @@
       ]
     }
   ],
+  "approved_dividends": [
+    {"ticker": "PDBC", "ex_date": "2026-12-03", "amount": 4.4871,
+     "note": "Special distribution declared 2 Dec 2026, paid 4 Dec 2026. Price about USD 13, so it is above the 30% sanity cap and was verified by hand."}
+  ],
   "intraday_reference_not_eod": {
     "date": "2026-10-27",
     "reference_nav_usd": 100118022.02,
