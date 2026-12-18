@@ -261,6 +261,15 @@ def rf_for_interval(rates, prev_iso, cur_iso, max_stale):
 
 # --------------------------------------------------------------------------- NAV
 
+def dividend_is_approved(config, ticker, day, amount):
+    """True when a large dividend was verified by hand against a primary source and listed in
+    config['approved_dividends'] (ticker, ex_date, amount per share, tolerance USD 0.005)."""
+    for a in config.get('approved_dividends', []):
+        if a['ticker'] == ticker and a['ex_date'] == day and abs(money(a['amount']) - amount) <= Decimal('0.005'):
+            return True
+    return False
+
+
 def construct_series(config, market, today=None):
     today = today or us_today()
     first_obs = config['first_public_observation_date']
@@ -298,8 +307,10 @@ def construct_series(config, market, today=None):
                     raise ValueError(f'Corporate action split for {x["ticker"]} on {day}: '
                                      'requires manual price-series normalization before release')
                 div = money(bar.get('dividend', 0.0))
-                if div < 0 or div > money(bar['close']) * Decimal('0.30'):
-                    raise ValueError(f'Suspicious dividend for {x["ticker"]} on {day}: {div}')
+                if div < 0 or (div > money(bar['close']) * Decimal('0.30')
+                               and not dividend_is_approved(config, x['ticker'], day, div)):
+                    raise ValueError(f'Suspicious dividend for {x["ticker"]} on {day}: {div}. If it is genuine, '
+                                     'add it to approved_dividends in data/portfolio_config.json')
                 dividends += money(x['shares']) * div
                 marked += money(x['official_basis_usd']) * money(bar['close']) / money(market[x['ticker']][ref]['close'])
             nav = nav_ref * (cash + marked + dividends) / v_ref
