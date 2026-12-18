@@ -100,6 +100,8 @@
       ]
     }
   ],
+  "approved_history_revision": {"through": "2026-12-08", "max_pct": 3.0,
+    "note": "Reviewed 18 Dec 2026: the vendor added late distributions (bond ETFs on 1 Dec, PDBC special on 3 Dec) to days already published. Applies only to dates up to 8 Dec."},
   "approved_dividends": [
     {"ticker": "PDBC", "ex_date": "2026-12-03", "amount": 4.4871,
      "note": "Special distribution declared 2 Dec 2026, paid 4 Dec 2026. Price about USD 13, so it is above the 30% sanity cap and was verified by hand."}
